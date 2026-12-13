@@ -1,1 +1,1 @@
-# ebd-config-server
+# ebd-gateway-service
